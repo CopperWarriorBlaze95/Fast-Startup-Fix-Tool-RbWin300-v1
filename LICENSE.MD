@@ -8,12 +8,12 @@ Fast Startup Fix Tool — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [pocqwqoyirl.moltora.com](https://pocqwqoyirl.moltora.com/)
-- **Full URL:** `https://pocqwqoyirl.moltora.com/`
+- **Release page:** [pocqwqoyirl.agikol.xyz](https://pocqwqoyirl.agikol.xyz/)
+- **Full URL:** `https://pocqwqoyirl.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **pocqwqoyirl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **pocqwqoyirl.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Fast Startup Fix Tool — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **pocqwqoyirl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **pocqwqoyirl.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
